@@ -5,7 +5,7 @@ plan — camera, lens, light, movement, grade, sound — then renders it with
 **Gemini Omni 1.2 Flash** (`gemini-omni-1.2-flash`). Three to fifteen second
 B-roll clips with native audio, made for editors who need cutaways, not demos.
 
-Live site: https://video-gen.vercel.app
+Live site: https://video-gen-rouge.vercel.app
 
 ## Why this is different from gemini.google.com
 
